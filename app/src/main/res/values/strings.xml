@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">手勢控制</string>
+    <string name="a11y_description">讓「手勢控制」依照鏡頭辨識到的手勢，在螢幕上模擬點擊、滑動與返回。此服務不會讀取畫面內容。</string>
+    <string name="usage">手勢說明（手掌對著前鏡頭）：\n\n• 移動手：移動游標（跟著食指根部）\n• 捏合（拇指碰食指）後放開：點擊\n• 捏合不動約 0.6 秒再放開：長按\n• 捏合 + 移動 + 放開：滑動（像用手指拖曳）\n• 握拳約 0.5 秒：返回\n• 比 YA（食指＋中指）約 0.8 秒：回主畫面\n\n停止方式：按下方「停止」，或通知列上的「停止」。</string>
+</resources>
